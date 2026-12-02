@@ -1,0 +1,4 @@
+-dontwarn com.google.mlkit.**
+-dontwarn com.google.android.gms.**
+-keep class com.floatingchan.app.ChanAccessibilityService { *; }
+-keep class com.floatingchan.app.OverlayService { *; }

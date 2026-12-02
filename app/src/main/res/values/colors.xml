@@ -1,0 +1,11 @@
+<resources>
+    <color name="night_900">#0F172A</color>
+    <color name="night_800">#1E293B</color>
+    <color name="dusk_purple">#4C1D95</color>
+    <color name="comet_pink">#F472B6</color>
+    <color name="comet_magenta">#EC4899</color>
+    <color name="sky">#38BDF8</color>
+    <color name="kumihimo">#E11D48</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#CBD5E1</color>
+</resources>

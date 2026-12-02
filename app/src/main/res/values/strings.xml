@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Floating Chan</string>
+    <string name="accessibility_label">Floating Chan Service</string>
+    <string name="accessibility_desc">Dipakai Floating Chan untuk mengambil tangkapan layar area yang kamu pilih (Google Search / Translate) tanpa keluar dari aplikasi yang sedang aktif. Tidak membaca atau mengirim data pribadi.</string>
+</resources>
